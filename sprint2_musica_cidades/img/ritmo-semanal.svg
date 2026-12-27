@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Percentagem da atividade semanal de cada cidade por dia" font-family="system-ui, sans-serif" font-size="13" fill="#666666">
+<rect width="640" height="380" fill="#ffffff"/>
+<text x="24" y="32" font-size="18" font-weight="600" fill="#191919">Atividade por dia em cada cidade</text>
+<text x="24" y="54">% das músicas de cada cidade, nos três dias analisados</text>
+<rect x="24" y="70" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="42" y="81" fill="#191919">Springfield</text>
+<rect x="144" y="70" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="162" y="81" fill="#191919">Shelbyville</text>
+<line x1="60" x2="616" y1="300" y2="300" stroke="#e5e5e5"/>
+<text x="52" y="304" text-anchor="end">0%</text>
+<line x1="60" x2="616" y1="250" y2="250" stroke="#e5e5e5"/>
+<text x="52" y="254" text-anchor="end">10%</text>
+<line x1="60" x2="616" y1="200" y2="200" stroke="#e5e5e5"/>
+<text x="52" y="204" text-anchor="end">20%</text>
+<line x1="60" x2="616" y1="150" y2="150" stroke="#e5e5e5"/>
+<text x="52" y="154" text-anchor="end">30%</text>
+<line x1="60" x2="616" y1="100" y2="100" stroke="#e5e5e5"/>
+<text x="52" y="104" text-anchor="end">40%</text>
+<path d="M126 300V120.0Q126 116.0 130 116.0H146Q150 116.0 150 120.0V300Z" fill="#257de0"><title>Springfield, Segunda: 36.8%</title></path>
+<path d="M154 300V152.5Q154 148.5 158 148.5H174Q178 148.5 178 152.5V300Z" fill="#f47230"><title>Shelbyville, Segunda: 30.3%</title></path>
+<text x="152" y="322" text-anchor="middle" fill="#191919">Segunda</text>
+<path d="M312 300V174.5Q312 170.5 316 170.5H332Q336 170.5 336 174.5V300Z" fill="#257de0"><title>Springfield, Quarta: 25.9%</title></path>
+<text x="310" y="182.5" text-anchor="end" fill="#191919" font-weight="600">25,9%</text>
+<path d="M340 300V115.0Q340 111.0 344 111.0H360Q364 111.0 364 115.0V300Z" fill="#f47230"><title>Shelbyville, Quarta: 37.8%</title></path>
+<text x="370" y="123.0" text-anchor="start" fill="#191919" font-weight="600">37,8%</text>
+<text x="338" y="322" text-anchor="middle" fill="#191919">Quarta</text>
+<path d="M498 300V117.5Q498 113.5 502 113.5H518Q522 113.5 522 117.5V300Z" fill="#257de0"><title>Springfield, Sexta: 37.3%</title></path>
+<path d="M526 300V145.0Q526 141.0 530 141.0H546Q550 141.0 550 145.0V300Z" fill="#f47230"><title>Shelbyville, Sexta: 31.8%</title></path>
+<text x="524" y="322" text-anchor="middle" fill="#191919">Sexta</text>
+<text x="24" y="358" font-size="12">Fonte: dados do curso TripleTen, 61 253 registos depois da limpeza.</text></svg>

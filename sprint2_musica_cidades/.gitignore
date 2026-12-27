@@ -1,0 +1,9 @@
+# dados do curso: não publicar
+dados/music_project_en.csv
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# gráfico feito com os dados de exemplo
+img/ritmo-semanal-exemplo.svg
